@@ -70,8 +70,8 @@ nav a[aria-current=page]{color:var(--ink2);font-weight:600;background:#1D5A5218}
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
 <script>
 // 1. Paste your Supabase project values here (Project Settings > API)
-const SUPABASE_URL = "";
-const SUPABASE_ANON_KEY = "";
+const SUPABASE_URL = "https://wtyeuadpdibqcwqktrnb.supabase.co";
+const SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Ind0eWV1YWRwZGlicWN3cWt0cm5iIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTY2Nzc1NzgsImV4cCI6MjExMjI1MzU3OH0.LdrSGOX2tgMelGcengpL0LT8xBFCidEsOWxyy8gNnwE";
 
 const db = (SUPABASE_URL && SUPABASE_ANON_KEY && window.supabase)
   ? window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY) : null;
