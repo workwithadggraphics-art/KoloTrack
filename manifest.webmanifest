@@ -1,0 +1,25 @@
+{
+  "id": "./",
+  "name": "KoloTrack",
+  "short_name": "KoloTrack",
+  "description": "Save alone or with a group, and prove every contribution.",
+  "lang": "en-NG",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0F3D38",
+  "theme_color": "#0F3D38",
+  "categories": ["finance", "productivity"],
+  "icons": [
+    { "src": "icon-192 (1).png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512 (1).png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-maskable-512 (1).png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ],
+  "shortcuts": [
+    { "name": "My savings", "url": "./index.html#savings", "icons": [{ "src": "icon-192 (1).png", "sizes": "192x192" }] },
+    { "name": "New goal", "url": "./index.html#newgoal", "icons": [{ "src": "icon-192.png (1)", "sizes": "192x192" }] },
+    { "name": "Groups", "url": "./index.html#groups", "icons": [{ "src": "icon-192.png (1)", "sizes": "192x192" }] }
+  ]
+}
